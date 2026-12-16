@@ -22,6 +22,7 @@ public class Microbe {
         this.generation = 1;
         this.alive = true;
     }
+
     public Microbe(String name, String species) {
         this(name, species, 50, 1.0);
     }
@@ -50,6 +51,7 @@ public class Microbe {
         this.name = name;
         return true;
     }
+
     public boolean setSize(double size) {
         if (size >= 0.5 && size <= 10.0) {
             this.size = size;
@@ -57,6 +59,7 @@ public class Microbe {
         }
         return false;
     }
+
     public boolean eat(int food) {
         if (!alive || food <= 0) {return false;}
         else {
@@ -66,9 +69,11 @@ public class Microbe {
             return true;
         }
     }
+
     public int metabolism() {
         return (int) Math.ceil(size * 3);
     }
+
     public void live() {
         if (!alive) {
             return;
@@ -79,6 +84,7 @@ public class Microbe {
             alive = false;
         }
     }
+    
     public boolean canDivide() {
         if (alive && energy >= 80) {return true;}
         else{return false;}
