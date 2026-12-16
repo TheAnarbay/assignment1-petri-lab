@@ -40,7 +40,11 @@ public class PetriDish {
 
     public void feedAll(int portion) {
         for(int i = 0; i < count; i++) {
+<<<<<<< HEAD
             slots[].eat(portion); }
+=======
+            slots[i].eat(portion); }
+>>>>>>> 9867e8b (feat: add Microbe, PetriDish, and Main)
     }
 
     public int tick() {
@@ -98,7 +102,11 @@ public class PetriDish {
 
     public int removeDead() {
         int writeIdx = 0;
+<<<<<<< HEAD
         for (int i = o; i < count; i++) {
+=======
+        for (int i = 0; i < count; i++) {
+>>>>>>> 9867e8b (feat: add Microbe, PetriDish, and Main)
             if (slots[i].isAlive()) {
                 slots[writeIdx] = slots[i];
                 writeIdx++;

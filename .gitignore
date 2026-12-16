@@ -1,4 +1,8 @@
 ﻿out/
 .idea/
 *.iml
+<<<<<<< HEAD
 *.class
+=======
+.DS_Store
+>>>>>>> 9867e8b (feat: add Microbe, PetriDish, and Main)
